@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://DocLabyrinth.github.io/longcat-test-site/sitemap.xml

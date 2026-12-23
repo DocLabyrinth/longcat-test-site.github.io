@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Longcat Test Website</title>
+    <link href="https://DocLabyrinth.github.io/longcat-test-site/feed.xml" rel="self" />
+    <link href="https://DocLabyrinth.github.io/longcat-test-site" />
+    <updated>2026-12-23T18:41:37+00:00</updated>
+    <author>
+        <name>Longcat</name>
+    </author>
+    <id>https://DocLabyrinth.github.io/longcat-test-site</id>
+
+    <entry>
+        <title>Test MCE Post</title>
+        <author>
+            <name>Longcat</name>
+        </author>
+        <link href="https://DocLabyrinth.github.io/longcat-test-site/test-mce-post/"/>
+        <id>https://DocLabyrinth.github.io/longcat-test-site/test-mce-post/</id>
+
+        <updated>2026-12-23T16:48:32+00:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Some quote here 🤑🙃🚇 Subsequently, the meme spread to English-language websites, primarily 4chan's /b/ where it was edited into various images, and even had a&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <blockquote>
+<h1>Some quote here</h1>
+</blockquote>
+<p>🤑🙃🚇</p>
+<p>Subsequently, the meme spread to English-language websites, primarily 4chan's /b/ where it was edited into various images, and even had a song written about it. A backstory was invented for the cat, involving a world-ending battle called "Catnarok" with a nemesis named "Tacgnol" (resembling Longcat with the colors inverted</p>
+<p>it was <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Image_editing" title="Image editing" id="mwVQ">edited</a></p>
+<figure class="post__image post__image--right"><img loading="lazy"  src="https://DocLabyrinth.github.io/longcat-test-site/media/posts/4/pika-impersonate-meowth.gif" alt="" width="88" height="32"></figure>
+<pre class="language-ruby"><code>class SomeTestClass
+  def my_function()
+  end
+end</code></pre>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Test Post</title>
+        <author>
+            <name>Longcat</name>
+        </author>
+        <link href="https://DocLabyrinth.github.io/longcat-test-site/test-post/"/>
+        <id>https://DocLabyrinth.github.io/longcat-test-site/test-post/</id>
+
+        <updated>2026-12-23T05:35:12+00:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    A backstory was invented for the cat, involving a world-ending battle called "Catnarok" with a nemesis named "Tacgnol" (resembling Longcat with the colors inverted)
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    A backstory was invented for the cat, involving a world-ending battle called "Catnarok" with a nemesis named "Tacgnol" (resembling Longcat with the colors inverted)
+  </p>
+<hr class="separator separator--dots" />
+
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://DocLabyrinth.github.io/longcat-test-site/media/posts/3/psyduck-attack-2.gif" height="32" width="88" alt="" >
+      
+    </figure>
+
+    <figure class="post__image post__image--center">
+      <img loading="lazy" src="https://DocLabyrinth.github.io/longcat-test-site/media/posts/3/pika-close-up-punch-stamp-2.gif" height="32" width="88" alt="" >
+      
+    </figure>
+
+    <figure class="blockquote">
+      <blockquote>Test quote here</blockquote>
+      <figcaption>test author</figcaption>
+    </figure>
+
+  <p>
+    
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
