@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Longcat Test Website</title>
-    <link href="https://DocLabyrinth.github.io/longcat-test-site/feed.xml" rel="self" />
-    <link href="https://DocLabyrinth.github.io/longcat-test-site" />
+    <link href="https://doclabyrinth.github.io/longcat-test-site.github.io/feed.xml" rel="self" />
+    <link href="https://doclabyrinth.github.io/longcat-test-site.github.io" />
     <updated>2026-12-23T18:41:37+00:00</updated>
     <author>
         <name>Longcat</name>
     </author>
-    <id>https://DocLabyrinth.github.io/longcat-test-site</id>
+    <id>https://doclabyrinth.github.io/longcat-test-site.github.io</id>
 
     <entry>
         <title>Test MCE Post</title>
         <author>
             <name>Longcat</name>
         </author>
-        <link href="https://DocLabyrinth.github.io/longcat-test-site/test-mce-post/"/>
-        <id>https://DocLabyrinth.github.io/longcat-test-site/test-mce-post/</id>
+        <link href="https://doclabyrinth.github.io/longcat-test-site.github.io/test-mce-post/"/>
+        <id>https://doclabyrinth.github.io/longcat-test-site.github.io/test-mce-post/</id>
 
         <updated>2026-12-23T16:48:32+00:00</updated>
             <summary type="html">
@@ -31,7 +31,7 @@
 <p>🤑🙃🚇</p>
 <p>Subsequently, the meme spread to English-language websites, primarily 4chan's /b/ where it was edited into various images, and even had a song written about it. A backstory was invented for the cat, involving a world-ending battle called "Catnarok" with a nemesis named "Tacgnol" (resembling Longcat with the colors inverted</p>
 <p>it was <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Image_editing" title="Image editing" id="mwVQ">edited</a></p>
-<figure class="post__image post__image--right"><img loading="lazy"  src="https://DocLabyrinth.github.io/longcat-test-site/media/posts/4/pika-impersonate-meowth.gif" alt="" width="88" height="32"></figure>
+<figure class="post__image post__image--right"><img loading="lazy"  src="https://doclabyrinth.github.io/longcat-test-site.github.io/media/posts/4/pika-impersonate-meowth.gif" alt="" width="88" height="32"></figure>
 <pre class="language-ruby"><code>class SomeTestClass
   def my_function()
   end
@@ -44,8 +44,8 @@ end</code></pre>
         <author>
             <name>Longcat</name>
         </author>
-        <link href="https://DocLabyrinth.github.io/longcat-test-site/test-post/"/>
-        <id>https://DocLabyrinth.github.io/longcat-test-site/test-post/</id>
+        <link href="https://doclabyrinth.github.io/longcat-test-site.github.io/test-post/"/>
+        <id>https://doclabyrinth.github.io/longcat-test-site.github.io/test-post/</id>
 
         <updated>2026-12-23T05:35:12+00:00</updated>
             <summary type="html">
@@ -62,12 +62,12 @@ end</code></pre>
 <hr class="separator separator--dots" />
 
     <figure class="post__image post__image--center">
-      <img loading="lazy" src="https://DocLabyrinth.github.io/longcat-test-site/media/posts/3/psyduck-attack-2.gif" height="32" width="88" alt="" >
+      <img loading="lazy" src="https://doclabyrinth.github.io/longcat-test-site.github.io/media/posts/3/psyduck-attack-2.gif" height="32" width="88" alt="" >
       
     </figure>
 
     <figure class="post__image post__image--center">
-      <img loading="lazy" src="https://DocLabyrinth.github.io/longcat-test-site/media/posts/3/pika-close-up-punch-stamp-2.gif" height="32" width="88" alt="" >
+      <img loading="lazy" src="https://doclabyrinth.github.io/longcat-test-site.github.io/media/posts/3/pika-close-up-punch-stamp-2.gif" height="32" width="88" alt="" >
       
     </figure>
 
