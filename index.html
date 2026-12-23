@@ -45,21 +45,83 @@
 
 <main class="h-full">
 
-   <header class="flex flex-col">
-      <nav
-         class="border-b-8 border-b-white bg-primary custom-bg-pink-polka mb-4 lg:mb-8 shadow-sm px-12 flex flex-col items-center pb-2 pt-4 lg:pt-8"
-         aria-label="Main">
-      
-         <div class="p-12 badge badge-outline bg-base-100 rounded-3xl border-4 border-double font-swanky">
-            <a id="logo" href="https://doclabyrinth.github.io/longcat-test-site.github.io/">
-                  <span class="title-gradient-text text-3xl lg:text-4xl">Longcat Test Website</span>
-            </a>
-         </div>
-         <div class="h-full w-full lg:w-2/3 flex flex-row justify-end items-end mt-8">
-                  <ul class="menu menu-horizontal hidden gap-4 pb-0 lg:pb-2 lg:flex">
+   <nav
+      class="border-b-8 border-b-white bg-primary custom-bg-pink-polka shadow-sm flex flex-col text-center lg:text-left items-center mb-4 lg:mb-8 py-4 lg:pt-8 px-6 lg:px-12"
+      aria-label="Main">
+   
+      <div class="p-12 badge badge-outline bg-base-100 rounded-3xl border-4 border-double font-swanky">
+         <a id="logo" href="https://doclabyrinth.github.io/longcat-test-site.github.io/">
+               <span class="title-gradient-text text-3xl lg:text-4xl">Longcat Test Website</span>
+         </a>
+      </div>
+      <div class="h-full w-full lg:w-2/3 flex flex-row justify-end items-end mt-8">
+               <ul class="menu menu-horizontal hidden gap-4 pb-0 lg:pb-2 lg:flex">
+            
+               <li>
+                        <a class="btn btn-xl font-swanky" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
+                            target="_self"  
+                               >
+            
+                           Book Me
+                        </a>
+            
+            
+               </li>
+               <li>
+                     <button class="btn btn-xl font-swanky" popovertarget="main-menu---Something\ Else-2"
+                        style="anchor-name: --main-menu---Something\ Else-2">Something Else</button>
+                     <ul class="z-10 w-48 rounded-box bg-base-100 p-2 shadow" aria-hidden="true" popover
+                        id="main-menu---Something\ Else-2"
+                        style="position-anchor: --main-menu---Something\ Else-2; position-area: bottom span-left;">
+                        
+                           <li>
+                                    <a class="btn btn-xl font-swanky" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
+                                        target="_self"  
+                                           >
+                        
+                                       Test
+                                    </a>
+                        
+                        
+                           </li>
+                           <li>
+                                 <button class="btn btn-xl font-swanky" popovertarget="main-menu---Other-3"
+                                    style="anchor-name: --main-menu---Other-3">Other</button>
+                                 <ul class="z-10 w-48 rounded-box bg-base-100 p-2 shadow" aria-hidden="true" popover
+                                    id="main-menu---Other-3"
+                                    style="position-anchor: --main-menu---Other-3; position-area: bottom span-left;">
+                                    
+                                       <li>
+                                                <a class="btn btn-xl font-swanky" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
+                                                    target="_self"  
+                                                       >
+                                    
+                                                   Deep
+                                                </a>
+                                    
+                                    
+                                       </li>
+                                    
+                                 </ul>
+                        
+                           </li>
+                        
+                     </ul>
+            
+               </li>
+            
+               </ul>         <div>
+                  <button class="btn flex lg:hidden" aria-label="Open menu" popovertarget="mobile-main-menu"
+                     style="anchor-name: --mobile-main-menu"><svg xmlns="http://www.w3.org/2000/svg" class="size-5" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                     </svg>
+                  </button>
+                  <ul class="z-10 w-full rounded-box bg-base-100 p-2 shadow lg:hidden" aria-hidden="true" popover id="mobile-main-menu"
+                     style="position-anchor: --mobile-main-menu; position-area: bottom;">
                
-                  <li>
-                           <a class="btn btn-xl font-swanky" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
+                  <li class="flex flex-row justify-center font-swanky">
+                           <a class="btn btn-xl w-full mb-2" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
                                target="_self"  
                                   >
                
@@ -68,15 +130,15 @@
                
                
                   </li>
-                  <li>
-                        <button class="btn btn-xl font-swanky" popovertarget="main-menu---Something\ Else-2"
-                           style="anchor-name: --main-menu---Something\ Else-2">Something Else</button>
-                        <ul class="z-10 w-48 rounded-box bg-base-100 p-2 shadow" aria-hidden="true" popover
-                           id="main-menu---Something\ Else-2"
-                           style="position-anchor: --main-menu---Something\ Else-2; position-area: bottom span-left;">
+                  <li class="flex flex-row justify-center font-swanky">
+                        <button class="btn btn-xl w-full" popovertarget="mobile-main-menu---Something\ Else-2"
+                           style="anchor-name: --mobile-main-menu---Something\ Else-2">Something Else</button>
+                        <ul class="w-full rounded-box bg-base-100 p-2 shadow" aria-hidden="true" " aria-hidden=" true" popover
+                           id="mobile-main-menu---Something\ Else-2"
+                           style="position-anchor: --mobile-main-menu---Something\ Else-2; position-area: bottom;">
                            
-                              <li>
-                                       <a class="btn btn-xl font-swanky" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
+                              <li class="flex flex-row justify-center font-swanky">
+                                       <a class="btn btn-xl w-full mb-2" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
                                            target="_self"  
                                               >
                            
@@ -85,15 +147,15 @@
                            
                            
                               </li>
-                              <li>
-                                    <button class="btn btn-xl font-swanky" popovertarget="main-menu---Other-3"
-                                       style="anchor-name: --main-menu---Other-3">Other</button>
-                                    <ul class="z-10 w-48 rounded-box bg-base-100 p-2 shadow" aria-hidden="true" popover
-                                       id="main-menu---Other-3"
-                                       style="position-anchor: --main-menu---Other-3; position-area: bottom span-left;">
+                              <li class="flex flex-row justify-center font-swanky">
+                                    <button class="btn btn-xl w-full" popovertarget="mobile-main-menu---Other-3"
+                                       style="anchor-name: --mobile-main-menu---Other-3">Other</button>
+                                    <ul class="w-full rounded-box bg-base-100 p-2 shadow" aria-hidden="true" " aria-hidden=" true" popover
+                                       id="mobile-main-menu---Other-3"
+                                       style="position-anchor: --mobile-main-menu---Other-3; position-area: bottom;">
                                        
-                                          <li>
-                                                   <a class="btn btn-xl font-swanky" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
+                                          <li class="flex flex-row justify-center font-swanky">
+                                                   <a class="btn btn-xl w-full mb-2" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
                                                        target="_self"  
                                                           >
                                        
@@ -103,86 +165,22 @@
                                        
                                           </li>
                                        
+                                       
                                     </ul>
                            
                               </li>
+                           
                            
                         </ul>
                
                   </li>
                
-                  </ul>         <div>
-                     <button class="btn flex lg:hidden" aria-label="Open menu" popovertarget="mobile-main-menu"
-                        style="anchor-name: --mobile-main-menu"><svg xmlns="http://www.w3.org/2000/svg" class="size-5" fill="none"
-                           viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                           <path d="M4 7h16M4 12h16M4 17h16" />
-                        </svg>
-                     </button>
-                     <ul class="z-10 w-full rounded-box bg-base-100 p-2 shadow lg:hidden" aria-hidden="true" popover id="mobile-main-menu"
-                        style="position-anchor: --mobile-main-menu; position-area: bottom;">
-                  
-                     <li class="flex flex-row justify-center font-swanky">
-                              <a class="btn btn-xl w-full mb-2" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
-                                  target="_self"  
-                                     >
-                  
-                                 Book Me
-                              </a>
-                  
-                  
-                     </li>
-                     <li class="flex flex-row justify-center font-swanky">
-                           <button class="btn btn-xl w-full" popovertarget="mobile-main-menu---Something\ Else-2"
-                              style="anchor-name: --mobile-main-menu---Something\ Else-2">Something Else</button>
-                           <ul class="w-full rounded-box bg-base-100 p-2 shadow" aria-hidden="true" " aria-hidden=" true" popover
-                              id="mobile-main-menu---Something\ Else-2"
-                              style="position-anchor: --mobile-main-menu---Something\ Else-2; position-area: bottom;">
-                              
-                                 <li class="flex flex-row justify-center font-swanky">
-                                          <a class="btn btn-xl w-full mb-2" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
-                                              target="_self"  
-                                                 >
-                              
-                                             Test
-                                          </a>
-                              
-                              
-                                 </li>
-                                 <li class="flex flex-row justify-center font-swanky">
-                                       <button class="btn btn-xl w-full" popovertarget="mobile-main-menu---Other-3"
-                                          style="anchor-name: --mobile-main-menu---Other-3">Other</button>
-                                       <ul class="w-full rounded-box bg-base-100 p-2 shadow" aria-hidden="true" " aria-hidden=" true" popover
-                                          id="mobile-main-menu---Other-3"
-                                          style="position-anchor: --mobile-main-menu---Other-3; position-area: bottom;">
-                                          
-                                             <li class="flex flex-row justify-center font-swanky">
-                                                      <a class="btn btn-xl w-full mb-2" href="https://doclabyrinth.github.io/longcat-test-site.github.io/"    
-                                                          target="_self"  
-                                                             >
-                                          
-                                                         Deep
-                                                      </a>
-                                          
-                                          
-                                             </li>
-                                          
-                                          
-                                       </ul>
-                              
-                                 </li>
-                              
-                              
-                           </ul>
-                  
-                     </li>
-                  
-                  
-                     </ul>         </div>
-      
-      
-         </div>
-      </nav>   </header>
-
+               
+                  </ul>         </div>
+   
+   
+      </div>
+   </nav>
       <div class="flex flex-col items-center p-6">
          <div class="w-full lg:w-3/4 flex flex-col lg:flex-row gap-12 items-start">
             <aside
