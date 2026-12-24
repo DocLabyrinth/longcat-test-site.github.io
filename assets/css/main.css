@@ -159,10 +159,10 @@
     transition: all 0.24s ease-out;
   }
   a:hover {
-    color: var(--color-accent);
+    color: var(--color-neutral);
   }
   a:active {
-    color: var(--color-accent);
+    color: var(--color-neutral);
   }
   a:focus {
     outline: none;
@@ -307,7 +307,7 @@
     top: 0;
     bottom: 0;
     left: 0;
-    width: calc(var(--size-selector) * 1 + 1vw);
+    width: calc(var(--size-selector) * 2 + 1vw);
     background-color: var(--color-primary);
   }
 
